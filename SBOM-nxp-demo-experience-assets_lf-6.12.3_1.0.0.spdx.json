@@ -2,29 +2,29 @@
   "SPDXID": "SPDXRef-DOCUMENT",
   "spdxVersion": "SPDX-2.3",
   "creationInfo": {
-    "created": "2024-11-27T06:45:48Z",
+    "created": "2025-03-04T09:23:42Z",
     "creators": [
       "Organization: NXP"
     ],
     "licenseListVersion": "3.20"
   },
-  "name": "nxp-demo-experience-assets-lf-6.6.52_2.2.0",
+  "name": "nxp-demo-experience-assets-lf-6.12.3_1.0.0",
   "dataLicense": "CC0-1.0",
   "hasExtractedLicensingInfos": [
     {
-      "licenseId": "LicenseRef-bf9973bb-8090-4f76-adea-710fd5e3efbc",
+      "licenseId": "LicenseRef-3189476f-5b70-4a90-9c18-5da934503c05",
       "extractedText": "NONE",
-      "name": "LA_OPT_Online Code Hosting NXP_Software_License - v1.2 October 2023"
+      "name": "LA_OPT_Online Code Hosting NXP_Software_License - v1.3 December 2024"
     }
   ],
-  "documentNamespace": "https://nxp.com/spdx/1563e600-44c3-4cef-a6bd-e60c50dde1ef",
+  "documentNamespace": "https://nxp.com/spdx/2978b9b9-8696-4373-a328-7eae18e20bd7",
   "packages": [
     {
-      "SPDXID": "SPDXRef-package-1563e600-44c3-4cef-a6bd-e60c50dde1ef",
+      "SPDXID": "SPDXRef-package-2978b9b9-8696-4373-a328-7eae18e20bd7",
       "name": "nxp-demo-experience-assets",
-      "versionInfo": "lf-6.6.52_2.2.0",
-      "licenseConcluded": "(LicenseRef-bf9973bb-8090-4f76-adea-710fd5e3efbc)",
-      "licenseDeclared": "(LicenseRef-bf9973bb-8090-4f76-adea-710fd5e3efbc)",
+      "versionInfo": "lf-6.12.3_1.0.0",
+      "licenseConcluded": "(LicenseRef-3189476f-5b70-4a90-9c18-5da934503c05)",
+      "licenseDeclared": "(LicenseRef-3189476f-5b70-4a90-9c18-5da934503c05)",
       "downloadLocation": "https://github.com/nxp-imx-support/nxp-demo-experience-assets",
       "originator": "Organization: NXP",
       "supplier": "NOASSERTION",
@@ -36,7 +36,7 @@
     {
       "spdxElementId": "SPDXRef-DOCUMENT",
       "relationshipType": "DESCRIBES",
-      "relatedSpdxElement": "SPDXRef-package-1563e600-44c3-4cef-a6bd-e60c50dde1ef"
+      "relatedSpdxElement": "SPDXRef-package-2978b9b9-8696-4373-a328-7eae18e20bd7"
     }
   ]
 }
