@@ -4,6 +4,8 @@
 
 Model  | File    | License | Origin
 ---    | ---     | ---     | --- 
+MediaPipe BlazePalm Detector | palm_detection_full_quant.tflite | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) | [MediaPipe](https://github.com/google/mediapipe/blob/master/docs/solutions/models.md). Authors: Fan Zhang, Google; Valentin Bazarevsky, Google; Andrey Vakunov, Google; Andrei Tkachenka, Google; George Sung, Google; Chuo-Ling Chang, Google; Matthias Grundmann, Google
+MediaPipe Hand Landmark | hand_landmark_full_quant.tflite | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) | [MediaPipe](https://github.com/google/mediapipe/blob/master/docs/solutions/models.md). Authors: Fan Zhang, Google; Valentin Bazarevsky, Google; Andrey Vakunov, Google; Andrei Tkachenka, Google; George Sung, Google; Chuo-Ling Chang, Google; Matthias Grundmann, Google
 MediaPipe BlazeFace Short Range | face_detection_ptq.tflite | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) | [MediaPipe](https://github.com/google/mediapipe/blob/master/docs/solutions/models.md). Author: Valentin Bazarevsky, Google
 MediaPipe Face Mesh | face_landmark_ptq.tflite | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) | [MediaPipe](https://github.com/google/mediapipe/blob/master/docs/solutions/models.md). Authors: Ivan Grishchenko, Google; Artsiom Ablavatski, Google; Yury Kartynnik, Google
 MediaPipe Iris | iris_landmark_ptq.tflite | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) | [MediaPipe](https://github.com/google/mediapipe/blob/master/docs/solutions/models.md). Authors: Andrey Vakunov, Google; Ivan Grishchenko, Google; Artsiom Ablavatski, Google; Dmitry Lagun, Google
@@ -18,3 +20,4 @@ SSD-Lite MobileNetV2 | ssdlite_mobilenet_v2_coco_no_postprocess.tflite<br>ssdlit
 SSD MobileNetV2 COCO | ssd_mobilenet_v2_coco_quant_postprocess.tflite | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) | [Google Coral](https://github.com/google-coral/test_data)
 SSD MobileNetV2 COCO Labels | coco_labels_list.txt | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) | [Google Coral](https://github.com/google-coral/test_data)
 YOLOv4-tiny | yolov4_tiny_smk_call.tflite | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) | [darknet](https://github.com/AlexeyAB/darknet/)
+Keypoint classifier | keypoint_classifier.tflite | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) | [Kazuhito00](https://github.com/Kazuhito00/hand-gesture-recognition-using-mediapipe)
