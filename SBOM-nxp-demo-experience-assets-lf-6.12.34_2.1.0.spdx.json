@@ -2,13 +2,13 @@
   "SPDXID": "SPDXRef-DOCUMENT",
   "spdxVersion": "SPDX-2.3",
   "creationInfo": {
-    "created": "2025-06-17T21:05:13Z",
+    "created": "2025-09-09T23:52:33Z",
     "creators": [
       "Organization: NXP"
     ],
     "licenseListVersion": "3.20"
   },
-  "name": "nxp-demo-experience-assets-lf-6.12.20_2.0.0",
+  "name": "nxp-demo-experience-assets-lf-6.12.34_2.1.0",
   "dataLicense": "CC0-1.0",
   "hasExtractedLicensingInfos": [
     {
@@ -17,29 +17,16 @@
       "name": "LA_OPT_Online Code Hosting NXP_Software_License - v1.4 May 2025"
     }
   ],
-  "documentNamespace": "https://nxp.com/spdx/e4189326-04d3-48aa-bc67-9be37f6c4580",
+  "documentNamespace": "https://nxp.com/spdx/7bb4f0ba-5aab-41ff-a4a5-d4d42cc42b2b",
   "packages": [
     {
-      "SPDXID": "SPDXRef-package-e4189326-04d3-48aa-bc67-9be37f6c4580",
+      "SPDXID": "SPDXRef-package-7bb4f0ba-5aab-41ff-a4a5-d4d42cc42b2b",
       "name": "nxp-demo-experience-assets",
-      "versionInfo": "lf-6.12.20_2.0.0",
+      "versionInfo": "lf-6.12.34_2.1.0",
       "licenseConcluded": "(LicenseRef-babf777f-042b-42df-a5bf-638993427038)",
       "licenseDeclared": "(LicenseRef-babf777f-042b-42df-a5bf-638993427038)",
-      "downloadLocation": "https://github.com/nxp-imx-support/nxp-demo-experience-assets",
+      "downloadLocation": "NOASSERTION",
       "originator": "Organization: NXP",
-      "supplier": "NOASSERTION",
-      "externalRefs": [],
-      "filesAnalyzed": false
-    },
-    {
-      "SPDXID": "SPDXRef-package-1c1367bd-ccc8-45ae-b661-ad7a7ed3925e",
-      "name": "aliceos-kernel",
-      "versionInfo": "master-20130130",
-      "licenseConcluded": "MIT",
-      "licenseDeclared": "MIT",
-      "homepage": "https://github.com/OrdinaryMagician/aliceos-kernel",
-      "downloadLocation": "https://github.com/OrdinaryMagician/aliceos-kernel/tree/master",
-      "originator": "Organization: aliceos-kernel",
       "supplier": "NOASSERTION",
       "externalRefs": [],
       "filesAnalyzed": false
@@ -49,12 +36,7 @@
     {
       "spdxElementId": "SPDXRef-DOCUMENT",
       "relationshipType": "DESCRIBES",
-      "relatedSpdxElement": "SPDXRef-package-e4189326-04d3-48aa-bc67-9be37f6c4580"
-    },
-    {
-      "spdxElementId": "SPDXRef-package-e4189326-04d3-48aa-bc67-9be37f6c4580",
-      "relationshipType": "CONTAINS",
-      "relatedSpdxElement": "SPDXRef-package-1c1367bd-ccc8-45ae-b661-ad7a7ed3925e"
+      "relatedSpdxElement": "SPDXRef-package-7bb4f0ba-5aab-41ff-a4a5-d4d42cc42b2b"
     }
   ]
 }
