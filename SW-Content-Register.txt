@@ -1,8 +1,8 @@
 NXP Software Content Register
 
 Package:                    nxp-demo-experience-assets
-Version:                    4.17
-Date:                       June 2026
+Version:                    5.0
+Date:                       September 2026
 Outgoing License:           LA_OPT_Online Code Hosting NXP_Software_License - v1.4 May 2025
                             Files may be distributed according to the license noted in the headers or README.md files
 License File:               LICENSE.txt
@@ -10,7 +10,7 @@ Package Category:           Demo application
 Type of content:            Machine learning models, videos, graphics, images, compiled executables
 Description and comments:   GoPoint for i.MX Applications Processors data, models and utility program
 Release Location:           https://github.com/nxp-imx-support/nxp-demo-experience-assets
-Origin:                     NXP (propietary)
+Origin:                     NXP (Proprietary)
                             VIT_Model (BSD-3-Clause)
                             The TensorFlow Authors (Apache-2.0)
                             Google LLC (Apache-2.0)
