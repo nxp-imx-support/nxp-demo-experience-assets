@@ -2,6 +2,14 @@
 
 ## Licensing of models
 
+All `*_neutron_95.tflite`, `*_neutron_952.tflite` and `*_neutron_937.tflite` models are compiled
+from the corresponding original models below using eIQ Neutron SDK 3.3.0
+`neutron-compiler --target <imx95|imx952|imx937>`. The i.MX 937 set covers the four DMS models
+(face detection, face landmark, iris landmark and YOLOv4-tiny smoking/calling).
+They retain the original models' licenses. Use each one only with a compatible Neutron runtime for its
+target (for example, the i.MX 937 models are not substitutes for the i.MX 95 or i.MX 952 variants).
+Update GoPoint's download-manifest SHA-1 checksums when regenerating these files.
+
 Model  | File    | License | Origin
 ---    | ---     | ---     | --- 
 MediaPipe BlazePalm Detector | palm_detection_full_quant.tflite | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) | [MediaPipe](https://github.com/google/mediapipe/blob/master/docs/solutions/models.md). Authors: Fan Zhang, Google; Valentin Bazarevsky, Google; Andrey Vakunov, Google; Andrei Tkachenka, Google; George Sung, Google; Chuo-Ling Chang, Google; Matthias Grundmann, Google

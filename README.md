@@ -68,18 +68,26 @@ image when the `fsl-imx-xwayland` distribution is selected on supported devices.
 packagegroup-imx-gopoint
 ```
 
-The table below lists the GoPoint framework components for the `lf-6.18.37_2.1.0` release. Use the branch
+The table below lists the GoPoint framework components for the `lf-6.18.54_2.2.0` release. Use the branch
 of this repository that matches the release you are working with, because asset URLs in the download
 manifest embed the branch name.
 
 | Name | Branch |
 |---|---|
-| `nxp-demo-experience` | `lf-6.18.37_2.1.0` |
-| `nxp-demo-experience-demos-list` | `lf-6.18.37_2.1.0` |
-| `nxp-demo-experience-assets` | `lf-6.18.37_2.1.0` |
-| `meta-nxp-demo-experience` | `wrynose-6.18.37-2.1.0` |
+| `nxp-demo-experience` | `lf-6.18.54_2.2.0` |
+| `nxp-demo-experience-demos-list` | `lf-6.18.54_2.2.0` |
+| `nxp-demo-experience-assets` | `lf-6.18.54_2.2.0` |
+| `meta-nxp-demo-experience` | `wrynose-6.18.54-2.2.0` |
 
-### Changes in this release
+### Changes in the lf-6.18.54_2.2.0 release
+
+- Added Neutron-converted model variants for i.MX 937: `face_detection_ptq_neutron_937.tflite`,
+  `face_landmark_ptq_neutron_937.tflite`, `iris_landmark_ptq_neutron_937.tflite`, and
+  `yolov4_tiny_smk_call_neutron_937.tflite`.
+- Added `images/imx937_dms_info.jpeg`, the Driver Monitoring System information image for i.MX 937.
+- Recompiled the i.MX 95 and i.MX 952 Neutron models with eIQ Neutron SDK 3.3.0.
+
+### Changes in the lf-6.18.37_2.1.0 release
 
 - Added Neutron-converted model variants for i.MX 952: `face_detection_ptq_neutron_952.tflite`,
   `face_landmark_ptq_neutron_952.tflite`, `iris_landmark_ptq_neutron_952.tflite`, and
@@ -90,7 +98,7 @@ manifest embed the branch name.
 - Added `images/imx952_dms_info.jpeg`, the Driver Monitoring System information image for i.MX 952.
 
 For the list of supported boards, see the
-[supported boards table in meta-nxp-demo-experience](https://github.com/nxp-imx-support/meta-nxp-demo-experience/blob/wrynose-6.18.37-2.1.0/README.md#supported-boards).
+[supported boards table in meta-nxp-demo-experience](https://github.com/nxp-imx-support/meta-nxp-demo-experience/blob/wrynose-6.18.54-2.2.0/README.md#supported-boards).
 
 For the per-application SoC support matrix, see the
 [example applications package](https://github.com/nxp-imx-support/nxp-demo-experience-demos-list).
@@ -220,10 +228,10 @@ updating them.
 
 2. Check out the branch that matches your BSP release. Asset paths are release-specific, so the branch
    must match the release that your example applications package refers to. For the
-   `lf-6.18.37_2.1.0` release, use the `lf-6.18.37_2.1.0` branch.
+   `lf-6.18.54_2.2.0` release, use the `lf-6.18.54_2.2.0` branch.
 
    ```bash
-   git checkout lf-6.18.37_2.1.0
+   git checkout lf-6.18.54_2.2.0
    ```
 
 3. Confirm the working tree state.
@@ -236,7 +244,7 @@ updating them.
    instead.
 
    ```bash
-   git clone --depth 1 --branch lf-6.18.37_2.1.0 https://github.com/nxp-imx-support/nxp-demo-experience-assets.git
+   git clone --depth 1 --branch lf-6.18.54_2.2.0 https://github.com/nxp-imx-support/nxp-demo-experience-assets.git
    ```
 
 ## Installation
@@ -287,7 +295,7 @@ SHA checksum. The alternate URL embeds the release branch, as in the following e
     {
       "name": "coco_labels.txt",
       "url": "https://github.com/google-coral/test_data/raw/master/coco_labels.txt",
-      "alt_url": "https://github.com/nxp-imx-support/nxp-demo-experience-assets/raw/lf-6.18.37_2.1.0/models/coco_labels.txt",
+      "alt_url": "https://github.com/nxp-imx-support/nxp-demo-experience-assets/raw/lf-6.18.54_2.2.0/models/coco_labels.txt",
       "sha": "52852394f9acf1faa39526a5f010e89a17f91f98"
     }
   ]
@@ -326,7 +334,7 @@ package. See [Related Documentation](#related-documentation).
 To confirm an asset is reachable before running an example, fetch it directly.
 
 ```bash
-curl -fSLO https://github.com/nxp-imx-support/nxp-demo-experience-assets/raw/lf-6.18.37_2.1.0/models/coco_labels.txt
+curl -fSLO https://github.com/nxp-imx-support/nxp-demo-experience-assets/raw/lf-6.18.54_2.2.0/models/coco_labels.txt
 ```
 
 ## Examples
@@ -395,14 +403,14 @@ revision than the one the patch was generated against. Ask for the exact SDK rel
 | Task | Command |
 |---|---|
 | Clone the repository | `git clone https://github.com/nxp-imx-support/nxp-demo-experience-assets.git` |
-| Shallow clone the release branch | `git clone --depth 1 --branch lf-6.18.37_2.1.0 https://github.com/nxp-imx-support/nxp-demo-experience-assets.git` |
-| Switch to the release branch | `git checkout lf-6.18.37_2.1.0` |
+| Shallow clone the release branch | `git clone --depth 1 --branch lf-6.18.54_2.2.0 https://github.com/nxp-imx-support/nxp-demo-experience-assets.git` |
+| Switch to the release branch | `git checkout lf-6.18.54_2.2.0` |
 | Check working tree state | `git status` |
 | Fetch the latest changes | `git pull` |
 | List the models | `ls models/*.tflite` |
 | Find Neutron model variants | `ls models/ \| grep neutron` |
 | Verify an asset checksum | `sha1sum models/coco_labels.txt` |
-| Download an asset directly | `curl -fSLO https://github.com/nxp-imx-support/nxp-demo-experience-assets/raw/lf-6.18.37_2.1.0/models/coco_labels.txt` |
+| Download an asset directly | `curl -fSLO https://github.com/nxp-imx-support/nxp-demo-experience-assets/raw/lf-6.18.54_2.2.0/models/coco_labels.txt` |
 | Copy an asset to the EVK | `scp models/coco_labels.txt root@<EVK_IP_ADDRESS>:` |
 | Copy an asset into the on-target cache | `scp models/coco_labels.txt root@<EVK_IP_ADDRESS>:/opt/gopoint-apps/downloads/` |
 | Apply a low-power example patch | `git apply patches/0001-Add-low-power-kws-detection-demo.patch` |
@@ -418,7 +426,7 @@ revision than the one the patch was generated against. Ask for the exact SDK rel
 | Checksum verification fails | The downloaded file does not match the recorded `sha` value | Delete the cached file, download again, then compare with `sha1sum` |
 | A Neutron model fails to load | The variant does not match the target SoC | Use the `_neutron_95` or `_neutron_952` variant that matches your board |
 | A patch fails to apply | The patch is being applied to the Linux kernel, or to a different MCUXpresso SDK version | Apply it from the root of an MCUXpresso SDK for i.MX 93 tree, then confirm the SDK version with the repository owner |
-| Cloning is very slow | This repository stores large binary assets | Use `git clone --depth 1 --branch lf-6.18.37_2.1.0` |
+| Cloning is very slow | This repository stores large binary assets | Use `git clone --depth 1 --branch lf-6.18.54_2.2.0` |
 
 ## Related Documentation
 
@@ -438,7 +446,7 @@ supported channel for this project.
 When you report an asset issue, include the following so it can be reproduced:
 
 - The asset path in this repository, for example `models/coco_labels.txt`.
-- The branch of this repository the asset was fetched from, for example `lf-6.18.37_2.1.0`.
+- The branch of this repository the asset was fetched from, for example `lf-6.18.54_2.2.0`.
 - Your board and SoC, and the BSP release you are running.
 - The example application that failed, and the full console output.
 
